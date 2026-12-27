@@ -16,4 +16,4 @@
 
 Города и контакты разместил в шапке. Можно сразу проверить, работает ли компания в нужном регионе, выбрать услугу и перейти к расчёту.
 
-[Галерея на Behance](https://www.behance.net/gallery/256277559/insajt-sajt-klininga-dlja-raznyh-obektov) · [Портфолио](https://bambooe-sites.ru/)
+[Галерея на Behance](https://www.behance.net/gallery/256277559/insajt-sajt-klininga-dlja-raznyh-obektov) · [Экраны и описание проекта](https://bambooe-sites.ru/projects/insait-cleaning/)

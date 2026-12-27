@@ -16,4 +16,4 @@
 
 Рядом с технической частью разместил раздел об экономике хозяйства. Из каталога можно перейти к индивидуальному расчёту для своей фермы.
 
-[Галерея на Behance](https://www.behance.net/gallery/256271763/KukmarAgro-katalog-oborudovanija-dlja-fermy) · [Портфолио](https://bambooe-sites.ru/)
+[Галерея на Behance](https://www.behance.net/gallery/256271763/KukmarAgro-katalog-oborudovanija-dlja-fermy) · [Экраны и описание проекта](https://bambooe-sites.ru/projects/kukmaragro/)

@@ -16,4 +16,4 @@
 
 В корзине можно продолжить оформление заказа. Условия доставки по Липецку, самовывоза и оплаты вынес на отдельные страницы. Для корпоративных заказов сделал свой раздел.
 
-[Галерея на Behance](https://www.behance.net/gallery/256257985/cvettorg-sajt-cvetochnogo-magazina) · [Портфолио](https://bambooe-sites.ru/)
+[Галерея на Behance](https://www.behance.net/gallery/256257985/cvettorg-sajt-cvetochnogo-magazina) · [Экраны и описание проекта](https://bambooe-sites.ru/projects/cvettorg/)

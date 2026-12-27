@@ -16,4 +16,4 @@
 
 Из галереи и разделов об услугах можно перейти к расчёту стоимости. Вопросы о составе и последовательности работ собрал в отдельном блоке.
 
-[Галерея на Behance](https://www.behance.net/gallery/256272297/recept-remonta-ot-interera-k-raschetu) · [Портфолио](https://bambooe-sites.ru/)
+[Галерея на Behance](https://www.behance.net/gallery/256272297/recept-remonta-ot-interera-k-raschetu) · [Экраны и описание проекта](https://bambooe-sites.ru/projects/retsept-remonta/)
