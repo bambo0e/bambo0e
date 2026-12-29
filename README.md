@@ -14,6 +14,19 @@
 - **[UPITER](https://bambooe-sites.ru/projects/upiter-mermaid/)**. Как объяснить разницу в цене двух комплектов и сохранить выбор в конфигураторе. Демопроект.
 - **[МетаПрораб](./ads/construction-vk.md)**. Из VK Ads получили 4 заявки на демо через сайт по 757,87 ₽. С учётом затрат на форму VK заявка стоила 1 155,97 ₽.
 
+## Стоимость работы
+
+| Услуга | Цена за работу |
+| --- | --- |
+| [Лендинг для одной услуги](https://bambooe-sites.ru/services/landing-page/?utm_source=github&utm_medium=referral&utm_campaign=profile_services) | от 45 000 ₽ за проект |
+| [Каталог с заявкой на товар](https://bambooe-sites.ru/services/product-catalog/?utm_source=github&utm_medium=referral&utm_campaign=profile_services) | от 75 000 ₽ за проект |
+| [Сайт компании со страницами услуг](https://bambooe-sites.ru/services/corporate-website/?utm_source=github&utm_medium=referral&utm_campaign=profile_services) | от 85 000 ₽ за проект |
+| [Ведение VK Ads](https://bambooe-sites.ru/services/vk-ads/?utm_source=github&utm_medium=referral&utm_campaign=profile_services) | от 25 000 ₽ в месяц |
+| [Ведение Telegram Ads](https://bambooe-sites.ru/services/telegram-ads/?utm_source=github&utm_medium=referral&utm_campaign=profile_services) | от 30 000 ₽ в месяц |
+| [Закупка размещений в Telegram и ВКонтакте](https://bambooe-sites.ru/services/ad-placement/?utm_source=github&utm_medium=referral&utm_campaign=profile_services) | от 20 000 ₽ за кампанию |
+
+В форме на странице услуги расскажите, что вы продаёте и какого действия ждёте от посетителя. Например, записи на замер или запроса цены по артикулу. Домен, хостинг, дополнительные интеграции, показы, публикации и комиссии оплачиваются отдельно.
+
 ## Инструменты
 
 **[Где цена не сходится?](./tools/rounding/README.md)** Три строки из рекламных отчётов и тест на округление. В калькулятор можно ввести свои цифры и узнать, при каком расходе получилась бы указанная цена.
