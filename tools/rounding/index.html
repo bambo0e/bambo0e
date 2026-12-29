@@ -1,0 +1,498 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="description" content="В какой из трёх строк рекламного отчёта округление цены не объясняет разницу? Решите задачу и проверьте свои числа в калькуляторе.">
+<title>Где цена не сходится? · bambo0e</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0NTMiIGhlaWdodD0iMzQ5IiB2aWV3Qm94PSItMTIgLTQgNDUzIDM0OSI+PGcgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjcgMCkgc2tld1goLTkpIj48cGF0aCBmaWxsPSIjZDdmZjQzIiBkPSJNNjEgNzUgMjggMzcgNDYgMjYgNzIgNjlaTTg4IDYxIDc4IDcgMTAwIDYgOTkgNjBaTTQ2IDk2IDIgNzYgMTEgNTkgNTIgODVaIj48L3BhdGg+PGc+PGVsbGlwc2UgY3g9IjExMyIgY3k9IjIwNyIgcng9IjEwNSIgcnk9IjExNiIgZmlsbD0iI2Q3ZmY0MyI+PC9lbGxpcHNlPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEyIDQpIj48ZWxsaXBzZSBjeD0iMTEzIiBjeT0iMjA3IiByeD0iNTMuNTUwMDAwMDAwMDAwMDA0IiByeT0iNzQuMjQiIGZpbGw9IiMxMTE4MjciPjwvZWxsaXBzZT48ZWxsaXBzZSBjeD0iMTI5IiBjeT0iMTcxLjA0IiByeD0iMTMiIHJ5PSIxNyIgZmlsbD0iI2YyZjBlOCI+PC9lbGxpcHNlPjwvZz48L2c+PGc+PGVsbGlwc2UgY3g9IjI5NSIgY3k9IjE2NiIgcng9IjEwOCIgcnk9IjE0OSIgZmlsbD0iI2Q3ZmY0MyI+PC9lbGxpcHNlPjxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEyIDQpIj48ZWxsaXBzZSBjeD0iMjk1IiBjeT0iMTY2IiByeD0iNTUuMDgiIHJ5PSI5NS4zNiIgZmlsbD0iIzExMTgyNyI+PC9lbGxpcHNlPjxlbGxpcHNlIGN4PSIzMTEiIGN5PSIxMTkuODEiIHJ4PSIxMyIgcnk9IjE3IiBmaWxsPSIjZjJmMGU4Ij48L2VsbGlwc2U+PC9nPjwvZz48L2c+PC9zdmc+">
+<style>
+@font-face{font-family:Bamboo;src:url(data:font/woff2;base64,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) format("woff2");font-display:swap}
+:root{--ink:#111827;--paper:#f2f0e8;--white:#fffef9;--blue:#3544e8;--lime:#d7ff43;--gray:#525970;--rule:#bebfc0;--error:#a31532;--green:#11623a;background:var(--paper);color:var(--ink);font:17px/1.45 Arial,sans-serif;letter-spacing:-.018em;font-variant-numeric:tabular-nums}
+*{box-sizing:border-box}
+body,h1,h2,h3,p,dl,dd,blockquote{margin:0}
+main{width:min(1150px,92%);margin:auto}
+[hidden]{display:none!important}
+:where(h1,h2,h3,p,span,div,small,dt,dd,blockquote){overflow-wrap:anywhere;min-width:0}
+button,input,select,a{font:inherit;color:inherit;letter-spacing:inherit;min-width:0}
+button,a,summary,select{cursor:pointer;touch-action:manipulation}
+button,a{min-height:44px;background:transparent;border:1px solid var(--ink);border-radius:8px;display:inline-flex;align-items:center;justify-content:center;gap:7px;line-height:1.18;font-weight:700;font-size:15px;padding:11px 16px;text-decoration:none}
+button:disabled{cursor:default}
+button:hover:enabled,a:hover{background:#e2e5ff}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+:focus:not(:focus-visible),[tabindex="-1"]:focus{outline:none}
+::selection{background:var(--lime);color:var(--ink)}
+small,.muted,footer{font-size:15px;color:var(--gray)}
+.row,header,footer,.brand,.head,.amount,.tag,.cta{display:flex;align-items:center;gap:12px}
+.row,header,footer,.amount,.cta{justify-content:space-between;flex-wrap:wrap}
+header{padding:18px 0;border-bottom:1px solid}
+.brand{font-size:23px;font-weight:700;letter-spacing:-.06em;gap:9px}
+.brand svg{width:53px;height:40px}
+.brand small{margin-left:7px;padding-left:17px;border-left:1px solid;letter-spacing:-.01em;font-weight:400}
+footer{padding:19px 0 30px;border-top:1px solid var(--rule);margin-top:38px}
+h1,.display{font:400 clamp(76px,8.1vw,110px)/.93 Bamboo,Arial,sans-serif;text-transform:uppercase;letter-spacing:0}
+h1 span{display:block;color:var(--blue)}
+h2{font-size:clamp(25px,2.4vw,36px);line-height:1.13;letter-spacing:-.045em}
+h3{font-size:20px;line-height:1.17;letter-spacing:-.035em}
+.intro{display:grid;grid-template-columns:1fr 1fr;gap:5%;align-items:center;padding:clamp(28px,3vw,48px) 0}
+.intro p{font-size:clamp(19px,1.65vw,23px);line-height:1.32;letter-spacing:-.027em}
+.intro small{display:block;margin-top:12px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px}
+.choice,.example{display:flex;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:17px;padding:clamp(15px,1.7vw,23px);background:var(--white);border-radius:15px;text-align:left;border:1px solid var(--rule)}
+.choice{font-size:17px;font-weight:400;line-height:1.35}
+.choice:hover:enabled{background:var(--white);border-color:var(--blue);box-shadow:0 0 0 1px var(--blue)}
+.head{font-size:clamp(18px,1.6vw,22px);font-weight:bold;line-height:1.17;letter-spacing:-.04em}
+.letter{flex:none;display:grid;place-items:center;width:39px;height:39px;background:var(--ink);color:#fff;border-radius:50%;font-weight:700;font-size:18px;letter-spacing:0}
+.line{display:flex;gap:3px;flex-direction:column}
+.line strong{font-size:clamp(22px,2vw,29px);line-height:1.19;letter-spacing:-.04em}
+.amount{padding-top:12px;border-top:1px solid var(--rule);gap:8px;margin-top:auto}
+.amount strong{font-size:20px;letter-spacing:-.03em}
+.cta{font-weight:bold;color:var(--blue);font-size:15px}
+.cta span:last-child{font-size:21px;line-height:1}
+.choice[aria-pressed=true]{border-color:var(--ink);box-shadow:0 0 0 1px var(--ink)}
+.choice.correct{border-color:var(--blue);box-shadow:0 0 0 1px var(--blue)}
+.choice.correct .letter{background:var(--lime);color:var(--ink)}
+.choice[disabled] .cta{color:var(--gray)}
+.choice.correct .cta{color:var(--blue)}
+#answer{margin-top:22px;scroll-margin-top:16px}
+.answer-card{border-radius:17px;background:var(--blue);color:#fff;padding:clamp(20px,3vw,38px);display:grid;grid-template-columns:1.03fr 1fr;align-items:center;gap:6%}
+.answer-card h2{color:var(--lime);margin:7px 0 15px}
+.answer-card p{max-width:48ch}
+.bars{display:grid;gap:19px}
+.bars .row{align-items:baseline;line-height:1.2;gap:5px}
+.bars strong{font-size:26px;letter-spacing:-.035em}
+.track{margin-top:9px;height:14px;border-radius:4px;background:#1f2eb9}
+.track span{background:var(--lime);display:block;height:100%;border-radius:4px}
+.track.limit span{background:#fff}
+.explanation{margin:16px 0 22px}
+.example{gap:12px;font-size:16px}
+.example .tag{font-weight:700;color:var(--green)}
+.example.target .tag{color:var(--blue)}
+.example button{margin-top:auto;align-self:start;font-size:14px}
+.example .math{padding:12px 0;border-block:1px solid var(--rule);font-size:17px;line-height:1.5}
+.example .math strong{display:block;margin-top:4px}
+.followup{display:grid;grid-template-columns:1fr 1fr;gap:4%;align-items:start;padding:5px 0 24px}
+.followup h3{margin-bottom:10px}
+blockquote{border-left:4px solid var(--blue);padding-left:17px;font-size:18px;line-height:1.45}
+#checker{margin-top:clamp(34px,4.4vw,60px);padding-top:29px;border-top:1px solid var(--ink);scroll-margin-top:6px}
+#checker>p{margin-top:9px;max-width:74ch}
+.fields{display:grid;grid-template-columns:.73fr repeat(3,minmax(0,1fr));gap:15px;margin-top:23px}
+.fields label{display:block;font-weight:700;font-size:15px;min-width:0}
+input,select{display:block;width:100%;margin-top:7px;padding:13px 10px 12px;font-size:17px;min-height:50px;line-height:1.3;border-radius:8px;border:1px solid #878a97;background:var(--white);font-weight:400}
+input[aria-invalid=true]{border-color:var(--error);box-shadow:0 0 0 1px var(--error)}
+input::placeholder{color:#666c7b}
+.error{font-size:14px;color:var(--error);display:block;font-weight:400;margin-top:5px}
+.error:empty{display:none}
+.actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin:18px 0 12px}
+.primary{background:var(--ink);color:#fff}
+.primary:hover:enabled{background:var(--blue);border-color:var(--blue)}
+#result{color:var(--white);background:var(--ink);border-radius:17px;padding:clamp(20px,3vw,38px);display:grid;grid-template-columns:.91fr 1fr;gap:6%;margin:24px 0;scroll-margin:20px}
+#result h3{font-size:clamp(22px,2vw,30px);color:var(--lime)}
+#result[data-ok="false"] h3{color:#ffb996}
+#result p{margin-top:13px}
+#result .display{font-size:clamp(45px,5vw,71px);line-height:1.03;margin-top:16px}
+#result dl{display:flex;flex-direction:column;justify-content:center;gap:12px}
+#result dl .row{gap:6px;border-bottom:1px solid #596078;padding-bottom:11px}
+#result dt{color:#d5d9e7;font-size:15px}
+#result dd{font-size:18px;font-weight:700}
+#result small{color:#d5d9e7;display:block;margin-top:3px}
+details{margin-top:23px;border-top:1px solid var(--rule);padding:16px 0 0}
+summary{font-weight:bold;min-height:44px;padding-block:9px}
+details p{max-width:75ch;margin:6px 0 15px}
+@media(min-width:781px) and (max-width:1000px){
+ .grid3{gap:10px}.head{gap:8px}.letter{height:31px;width:31px}.choice,.example{padding:14px}
+ .fields{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:780px){
+ :root{font-size:16px}
+ .brand small{display:none}header{padding:12px 0}.brand svg{width:43px;height:34px}.brand{font-size:20px;gap:7px}
+ .intro{display:block;padding:24px 0 17px}
+ h1{font-size:clamp(50px,9vw,66px)}h1 span{display:inline}
+ .intro p{font-size:18px;margin-top:12px}.intro small{margin-top:7px}
+ .grid3{grid-template-columns:minmax(0,1fr);gap:10px}
+ .head{font-size:18px;gap:9px}.letter{width:30px;height:30px;font-size:15px}
+ .choice{display:grid;grid-template-columns:1.15fr 1fr;gap:10px 7px;padding:13px 15px;position:relative}
+ .choice .head{grid-column:1/-1;padding-right:25px}
+ .choice .cta{position:absolute;top:17px;right:15px}
+ .choice:enabled .cta span:first-child{position:absolute;clip-path:inset(50%);width:1px;height:1px}
+ .choice:disabled .cta{position:static;grid-column:1/-1;font-size:14px}
+ .choice:disabled .head{padding-right:0}
+ .line,.amount{display:flex;flex-direction:column;align-items:flex-start;gap:4px;justify-content:space-between;margin:0;padding:0;border:0}
+ .amount{align-items:flex-end;text-align:right}
+ .line strong,.amount strong{font-size:clamp(16px,4.5vw,21px)}
+ .line small,.amount small{font-size:14px}
+ .answer-card,.followup,#result{grid-template-columns:minmax(0,1fr);gap:21px}
+ .bars{gap:13px}.bars strong{font-size:23px}
+ .example{padding:18px}.example button{align-self:stretch}
+ .fields{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:16px}
+ #checker{padding-top:20px}.actions{gap:8px}
+ footer{margin-top:20px}
+}
+@media(max-width:480px){
+ .fields{grid-template-columns:minmax(0,1fr);gap:11px}
+ .fields label{font-size:14px}
+ input,select{margin-top:4px;min-height:46px;padding:10px}
+ .actions button{flex-grow:1;padding-inline:10px}
+ .intro p{font-size:16px}
+ .intro small{font-size:14px}
+ .brand{font-size:18px}.brand svg{width:39px;height:31px}
+ header a{font-size:14px;padding:9px 11px}
+ .choice{padding:12px}.line small,.amount small{font-size:13px}
+ .choice .cta{right:12px;top:15px}
+}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="brand"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="453" height="349" viewBox="-12 -4 453 349"><g transform="translate(27 0) skewX(-9)"><path fill="#d7ff43" d="M61 75 28 37 46 26 72 69ZM88 61 78 7 100 6 99 60ZM46 96 2 76 11 59 52 85Z"></path><g><ellipse cx="113" cy="207" rx="105" ry="116" fill="#d7ff43"></ellipse><g transform="translate(12 4)"><ellipse cx="113" cy="207" rx="53.550000000000004" ry="74.24" fill="#111827"></ellipse><ellipse cx="129" cy="171.04" rx="13" ry="17" fill="#f2f0e8"></ellipse></g></g><g><ellipse cx="295" cy="166" rx="108" ry="149" fill="#d7ff43"></ellipse><g transform="translate(12 4)"><ellipse cx="295" cy="166" rx="55.08" ry="95.36" fill="#111827"></ellipse><ellipse cx="311" cy="119.81" rx="13" ry="17" fill="#f2f0e8"></ellipse></g></g></g></svg> bambo0e <small>Рекламные отчёты</small></div>
+ <a href="#checker">Своя строка ↓</a>
+</header>
+<section aria-labelledby="question">
+ <div class="intro">
+  <h1 id="question">Где цена <span>не сходится?</span></h1>
+  <div>
+   <p>Умножьте цену на число результатов. Во всех трёх строках сумма отличается от расхода. Где одного округления мало?</p>
+   <small>Считайте расход и количество точными. Округляйте цену до цента или копейки. Выберите одну строку.</small>
+  </div>
+ </div>
+ <div class="grid3" id="choices" role="group" aria-labelledby="question"></div>
+ <noscript>Чтобы пройти тест и проверить расчёты, включите JavaScript в браузере.</noscript>
+</section>
+<section id="answer" hidden tabindex="-1" aria-labelledby="verdict">
+ <div class="answer-card">
+  <div>
+   <span id="picked"></span>
+   <h2 id="verdict"></h2>
+   <p id="reason"></p>
+  </div>
+  <div class="bars">
+   <div><div class="row"><span>Разница с расходом</span><strong id="diff"></strong></div><div class="track" aria-hidden="true"><span></span></div></div>
+   <div><div class="row"><span>Предел округления</span><strong id="limit"></strong></div><div class="track limit" aria-hidden="true"><span id="limitbar"></span></div></div>
+  </div>
+ </div>
+ <div class="grid3 explanation" id="examples"></div>
+ <div class="followup">
+  <div>
+   <h3>Что спросить у автора отчёта?</h3>
+   <p>Рядом с ценой и числом переписок в строке Б стоит сноска [2]. Её текст остался за кадром. По одному снимку причину расхождения определить нельзя.</p>
+  </div>
+  <blockquote>«Пришлите, пожалуйста, выгрузку за тот же период с теми же фильтрами и пояснение к сноске. Какой расход и сколько переписок вошли в расчёт 0,75&nbsp;$?»</blockquote>
+ </div>
+ <button type="button" class="primary" id="retry">Скрыть ответ и повторить ↺</button>
+</section>
+<section id="checker" tabindex="-1" aria-labelledby="checker-title">
+ <h2 id="checker-title">Проверить свою строку</h2>
+ <p>Возьмите из одного отчёта расход, количество результатов и цену за один результат. Проверьте, что период и фильтры совпадают.</p>
+ <form id="form" autocomplete="off" novalidate>
+  <div class="fields">
+   <label>Валюта
+    <select id="currency" autocomplete="off">
+     <option value="RUB">Рубли ₽</option>
+     <option value="USD">Доллары $</option>
+    </select>
+   </label>
+   <label>Общий расход
+    <input id="spend" type="text" inputmode="decimal" placeholder="Например, 2 500" autocomplete="off" spellcheck="false" aria-describedby="hint spend-error">
+    <span class="error" id="spend-error"></span>
+   </label>
+   <label>Число результатов
+    <input id="count" type="text" inputmode="numeric" placeholder="Например, 30" autocomplete="off" spellcheck="false" aria-describedby="count-error">
+    <span class="error" id="count-error"></span>
+   </label>
+   <label>Цена из отчёта
+    <input id="reported" type="text" inputmode="decimal" placeholder="Например, 83,33" autocomplete="off" spellcheck="false" aria-describedby="hint reported-error">
+    <span class="error" id="reported-error"></span>
+   </label>
+  </div>
+  <div class="actions">
+   <button type="submit" class="primary">Проверить</button>
+   <button type="button" id="clear">Очистить поля</button>
+  </div>
+  <p class="muted" id="hint">Для тысяч подойдёт пробел, для дробной части — точка или запятая. В суммах допустимо до двух знаков после запятой.</p>
+ </form>
+ <section id="result" aria-labelledby="summary" tabindex="-1" hidden>
+  <div>
+   <h3 id="summary"></h3>
+   <p class="display" id="value"></p>
+   <small>Средняя цена по расчёту</small>
+   <p id="division"></p>
+   <p id="explain"></p>
+  </div>
+  <dl>
+   <div class="row"><dt>Цена из отчёта</dt><dd id="unit-price"></dd></div>
+   <div class="row"><dt>Цена из отчёта × количество</dt><dd id="product"></dd></div>
+   <div class="row"><dt>Произведение минус расход</dt><dd id="difference"></dd></div>
+   <div class="row"><dt>Предел разницы при округлении</dt><dd id="bound"></dd></div>
+   <div><dt>Какой расход дал бы цену из отчёта?</dt><dd id="range"></dd></div>
+  </dl>
+ </section>
+ <details>
+  <summary>Как учитывается половина копейки?</summary>
+  <p>Делю общий расход на количество результатов. Округляю один раз до ближайшей копейки или цента. Ровно половину округляю вверх (half-up).</p>
+  <p>Например, расход 2,01&nbsp;₽ на два результата даёт 1,005&nbsp;₽ за один. Цена после округления равна 1,01&nbsp;₽. Если подставить 1,00&nbsp;₽, разница по сумме тоже составит одну копейку. Но такая цена не пройдёт проверку, поскольку на середине выбирается верхнее значение.</p>
+  <p>Этот способ работает, если расход и число результатов точны. Если система считает среднюю по другим данным или округляет иначе, уточните методику в исходной выгрузке.</p>
+ </details>
+</section>
+<footer><span>Роман Лаптев · bambo0e</span><span>Расчёты выполняются на устройстве. Страница не сохраняет и не отправляет введённые данные.</span></footer>
+</main>
+<script>
+'use strict';
+// Суммы хранятся в целых копейках или центах, количество в целых событиях.
+const symbol=currency=>currency==='RUB'?'₽':'$';
+const unit=currency=>currency==='RUB'?'копейки':'цента';
+const nbsp='\u00a0';
+const positive=number=>number<0n?-number:number;
+const group=number=>String(number).replace(/\B(?=(\d{3})+(?!\d))/g,nbsp);
+const integerDigits=raw=>{
+ const s=raw.trim().replace(/[\u00A0\u202F\u2009\t ]+/g,' ');
+ if(!/^(?:\d{1,3}(?: \d{3})+|\d+)$/.test(s))throw Error('Разделяйте тысячи пробелами по три цифры.');
+ const digits=s.replaceAll(' ','');
+ if(digits.length>16)throw Error('Оставьте не больше 16 цифр до запятой.');
+ return digits;
+};
+function parseCount(raw){
+ const s=raw.trim();
+ if(!s)throw Error('Введите количество результатов.');
+ if(/[^\d\u00A0\u202F\u2009\t ]/.test(s))throw Error('Нужно целое число результатов без знака и дробной части.');
+ const n=BigInt(integerDigits(s));
+ if(n===0n)throw Error('При нуле результатов среднюю цену определить нельзя.');
+ return n;
+}
+function parseAmount(raw,currency){
+ let s=raw.trim().toLowerCase();
+ if(!s)throw Error('Введите сумму из отчёта.');
+ const token=/^(?:рублей|рубля|рубль|руб\.?|р\.|rub|usd|долл\.?|\$|₽)|(?:рублей|рубля|рубль|руб\.?|р\.|rub|usd|долл\.?|\$|₽)$/u;
+ const marker=s.match(token);
+ if(marker){
+  const moneyType=/^(?:usd|долл\.?|\$)$/u.test(marker[0])?'USD':'RUB';
+  if(moneyType!==currency)throw Error('Знак валюты отличается. Для этой строки выбрано '+symbol(currency)+'.');
+  s=s.replace(token,'').trim();
+ }
+ if(!s)throw Error('Укажите сумму цифрами.');
+ if(/^[-−]/u.test(s))throw Error('Сумма должна быть равна нулю или больше.');
+ if(/[^\d.,\u00A0\u202F\u2009\t ]/.test(s))throw Error('Укажите сумму цифрами, например 1 200,50.');
+ // При наличии двух разных разделителей последним отделены центы.
+ if(/^\d{1,3}(?:,\d{3})+\.\d{1,2}$/.test(s))s=s.replaceAll(',','');
+ if(/^\d{1,3}(?:\.\d{3})+,\d{1,2}$/.test(s))s=s.replaceAll('.','');
+ const parts=s.split(/[.,]/);
+ if(parts.length>2||parts.length===2&&!/^\d{1,2}$/.test(parts[1]))throw Error('После запятой или точки нужна одна или две цифры. Тысячи разделяйте пробелом.');
+ if(parts[0]!==parts[0].trim())throw Error('Уберите пробел перед дробной частью.');
+ const rubles=integerDigits(parts[0]||'0');
+ return BigInt(rubles)*100n+BigInt((parts[1]||'').padEnd(2,'0'));
+}
+// Граница половины положительной единицы входит в более высокую цену.
+function check(spend,count,reported){
+ if(count<=0n||spend<0n||reported<0n)throw RangeError('Нужны неотрицательные суммы и положительное количество.');
+ const quotient=spend/count,remainder=spend%count;
+ const rounded=quotient+(remainder*2n>=count?1n:0n);
+ const reverse=reported*count;
+ const difference=reverse-spend;
+ const min=reported===0n?0n:reverse-count/2n;
+ const max=reverse+(count-1n)/2n;
+ return {spend,count,reported,rounded,reverse,difference,min,max,
+         ok:reported===rounded,tie:remainder*2n===count,atLimit:positive(difference)*2n===count};
+}
+function money(minor,currency,showPlus=false){
+ const u=positive(minor);
+ return (minor<0n?'−':showPlus&&minor>0n?'+':'')+group(u/100n)+','+String(u%100n).padStart(2,'0')+nbsp+symbol(currency);
+}
+function halfLimit(count,currency){
+ const floor=money(count/2n,currency);
+ return count%2n?floor.replace(nbsp+symbol(currency),'5'+nbsp+symbol(currency)):floor;
+}
+function average({spend,count},currency){
+ const scaled=spend*10000n,whole=scaled/count;
+ const digits=String(whole%1000000n).padStart(6,'0');
+ const omitted=scaled%count!==0n;
+ return group(whole/1000000n)+','+(omitted?digits+'…':digits.slice(0,2)+digits.slice(2).replace(/0+$/,''))+nbsp+symbol(currency);
+}
+
+const options=[{"id":"A","letter":"А","label":"Выездной барбер","event":"Начало переписки","currency":"USD","count":69,"spendMinor":10045,"reportedUnitPriceMinor":146},{"id":"B","letter":"Б","label":"Магазин техники","event":"Начало переписки","currency":"USD","count":940,"spendMinor":69566,"reportedUnitPriceMinor":75},{"id":"C","letter":"В","label":"Реклама окон","event":"Успешное действие","currency":"RUB","count":126,"spendMinor":14224571,"reportedUnitPriceMinor":112893}];
+const get=id=>document.getElementById(id);
+const put=(id,value)=>{get(id).textContent=value};
+const make=(tag,cls,value)=>{
+ const node=document.createElement(tag);
+ if(cls)node.className=cls;
+ if(value!==undefined)node.textContent=value;
+ return node;
+};
+const controls=['spend','count','reported'];
+let exampleLoaded=false;
+const revisit=node=>{
+ node.focus({preventScroll:true});
+ node.scrollIntoView({block:'start'});
+};
+const rows=options.map(o=>{
+ const values=check(BigInt(o.spendMinor),BigInt(o.count),BigInt(o.reportedUnitPriceMinor));
+ return {...o,values};
+});
+const outlier=rows.find(o=>!o.values.ok);
+
+function heading(row){
+ const label=make('span','head');
+ label.append(make('span','letter',row.letter),make('span','',row.label));
+ return label;
+}
+function addChoice(row){
+ const {values:v,currency:c}=row;
+ const button=make('button','choice');
+ button.type='button';
+ button.setAttribute('aria-pressed','false');
+ const line=make('span','line');
+ const noun=row.event==='Начало переписки'?'Начатые переписки':'«'+row.event+'»';
+ line.append(make('small','',noun),make('strong','',group(v.count)+' × '+money(v.reported,c)));
+ const cost=make('span','amount');
+ cost.append(make('small','','Расход'),make('strong','',money(v.spend,c)));
+ const action=make('span','cta');
+ const text=make('span','','Выбрать строку'),arrow=make('span','','↗');
+ arrow.setAttribute('aria-hidden','true');
+ action.append(text,arrow);
+ button.append(heading(row),line,cost,action);
+ button.onclick=()=>guess(row);
+ get('choices').append(button);
+ return {row,button,text,arrow};
+}
+const answers=rows.map(addChoice);
+
+function addExplanation(row){
+ const {values:v,currency:c}=row;
+ const block=make('article','example'+(v.ok?'':' target'));
+ const head=make('h3');
+ head.append(heading(row));
+ const tag=make('p','tag',v.ok?'Округление объясняет разницу':'Стоит проверить расчёт');
+ const math=make('p','math',money(v.spend,c)+' ÷ '+group(v.count)+' = '+average(v,c));
+ math.append(make('strong','','После округления '+money(v.rounded,c)));
+ const explanation=v.ok
+  ? 'Умножаем '+money(v.reported,c)+' на '+group(v.count)+' и получаем '+money(v.reverse,c)+'. Это на '+money(positive(v.difference),c)+(v.difference>0n?' больше':' меньше')+' показанного расхода.'
+  : 'В отчёте указано '+money(v.reported,c)+'. Чтобы получить эту цену, на '+group(v.count)+' переписок нужно потратить хотя бы '+money(v.min,c)+'.';
+ const open=make('button','','Проверить строку '+row.letter+' ↓');
+ open.type='button';
+ open.onclick=()=>loadRow(row);
+ block.append(head,tag,math,make('p','',explanation),open);
+ get('examples').append(block);
+}
+
+function guess(selected){
+ if(!get('answer').hidden)return;
+ const {values:v,currency:c}=outlier;
+ const correct=selected.id===outlier.id;
+ for(const {row,button,text,arrow} of answers){
+  const picked=row===selected,exception=row===outlier;
+  button.setAttribute('aria-pressed',String(picked));
+  button.classList.toggle('correct',exception);
+  text.textContent=exception?(picked?'Ваш ответ верный':'Верный ответ'):(picked?'Ваш выбор':'Цена сходится');
+  arrow.textContent=exception?'✓':'';
+  button.disabled=true;
+ }
+ put('picked','Вы выбрали строку '+selected.letter);
+ put('verdict',correct?'Верно, это строка '+outlier.letter:'Проверить стоит строку '+outlier.letter);
+ put('reason',group(v.count)+' переписок по '+money(v.reported,c)+' дают '+money(v.reverse,c)+'. В отчёте потрачено '+money(v.spend,c)+'. При округлении на одну переписку приходится максимум полцента разницы.');
+ put('diff',money(positive(v.difference),c));
+ put('limit',halfLimit(v.count,c));
+ // Длина полосы пропорциональна пределу в сравнении с фактической разницей.
+ const percent=v.count*10000n/(2n*positive(v.difference));
+ get('limitbar').style.width=String(percent/100n)+'.'+String(percent%100n).padStart(2,'0')+'%';
+ get('examples').replaceChildren();
+ for(const row of rows)addExplanation(row);
+ get('answer').hidden=false;
+ revisit(get('answer'));
+}
+
+get('retry').onclick=()=>{
+ get('answer').hidden=true;
+ get('examples').replaceChildren();
+ for(const {button,text,arrow} of answers){
+  button.classList.remove('correct');
+  button.setAttribute('aria-pressed','false');
+  text.textContent='Выбрать строку';arrow.textContent='↗';button.disabled=false;
+ }
+ if(exampleLoaded)clearForm();
+ get('result').hidden=true;
+ answers[0].button.focus({preventScroll:true});
+ get('question').scrollIntoView({block:'start'});
+};
+
+function errorAt(id,message){
+ const field=get(id);
+ put(id+'-error',message);
+ if(message)field.setAttribute('aria-invalid','true');
+ else field.removeAttribute('aria-invalid');
+}
+function clearForm(){
+ for(const id of controls){get(id).value='';errorAt(id,'')}
+ get('result').hidden=true;
+ exampleLoaded=false;
+}
+function readForm(){
+ const c=get('currency').value;
+ let firstError;
+ const numbers={};
+ for(const id of controls){
+  const value=get(id).value;
+  try{
+   numbers[id]=id==='count'?parseCount(value):parseAmount(value,c);
+   errorAt(id,'');
+  }catch(e){
+   firstError=firstError||get(id);
+   errorAt(id,e.message);
+  }
+ }
+ if(firstError){
+  get('result').hidden=true;
+  firstError.focus();
+  return;
+ }
+ return check(numbers.spend,numbers.count,numbers.reported);
+}
+function showResult(v,c){
+ put('summary',v.ok?'Цена сходится':'Цена отличается от расчёта');
+ put('value',money(v.rounded,c));
+ put('division',money(v.spend,c)+' ÷ '+group(v.count)+' = '+average(v,c));
+ const text=[];
+ if(v.tie)text.push('Средняя цена ровно посередине между двумя значениями. Половину '+unit(c)+' округляем вверх.');
+ if(v.atLimit&&!v.ok)text.push('Разница по сумме ровно на границе. Цена из отчёта округлена вниз.');
+ else if(!v.ok)text.push('Одного округления недостаточно. Сверьте период, фильтры и способ расчёта средней цены.');
+ else if(v.difference===0n)text.push('При умножении цены из отчёта на количество получается точная сумма расхода.');
+ else text.push('Разницу при обратном умножении можно объяснить округлением средней цены.');
+ put('explain',text.join(' '));
+ put('unit-price',money(v.reported,c));
+ put('product',money(v.reverse,c));
+ put('difference',money(v.difference,c,true));
+ put('bound',halfLimit(v.count,c));
+ put('range',v.min===v.max?money(v.min,c):'От '+money(v.min,c)+' до '+money(v.max,c)+' включительно');
+ get('result').dataset.ok=String(v.ok);
+ get('result').hidden=false;
+}
+function loadRow(row){
+ clearForm();
+ get('currency').value=row.currency;
+ const v=row.values;
+ for(const id of controls)get(id).value=id==='count'?group(v.count):money(v[id],row.currency).slice(0,-2);
+ exampleLoaded=true;
+ showResult(v,row.currency);
+ revisit(get('checker'));
+}
+get('form').onsubmit=event=>{
+ event.preventDefault();
+ const result=readForm();
+ if(!result)return;
+ showResult(result,get('currency').value);
+ revisit(get('result'));
+};
+function stale(event){
+ exampleLoaded=false;
+ get('result').hidden=true;
+ if(event.target.id==='currency')for(const id of controls)errorAt(id,'');
+ else if(controls.includes(event.target.id))errorAt(event.target.id,'');
+}
+get('form').oninput=stale;
+get('currency').onchange=stale;
+get('clear').onclick=()=>{clearForm();get('spend').focus()};
+window.addEventListener('pagehide',clearForm);
+
+</script>
+</body>
+</html>
